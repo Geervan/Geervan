@@ -10,7 +10,7 @@
 
 # 👾 who am I
 
-I'm **Geervan**, a 2nd year computer science student who spends a lot of time building strange software experiments.
+I'm **Geervan**, a 3rd year computer science student who spends a lot of time building strange software experiments.
 
 I’m not particularly interested in cloning the same SaaS dashboard for the hundredth time.  
 I like poking weird ideas in software just to see what happens.
