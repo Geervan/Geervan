@@ -30,12 +30,12 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="38"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="38"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="38"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" height="38"/>
+<img src="https://cdn.jsdelivr.net/gh/mrdoob/three.js@dev/files/icon.svg" height="38" style="filter: invert(1);"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="38"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" height="38"/>
-<img src="https://neon.tech/brand/neon-logo-dark.svg" height="38"/>
+<img src="https://cdn.svglogos.dev/logos/neon-tech.svg" height="38"/>
 </p>
----
+
 
 ### 👾 about
 
