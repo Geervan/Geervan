@@ -43,20 +43,20 @@
 
 ### 🧪 experiments
 
-**Antigravity Portable** — making a development environment that doesn't care which machine you're on.
+**Antigravity Portable** -> making a development environment that doesn't care which machine you're on.
 
-**MUJSLCM** — *"why doesn't this exist?"* → a mobile client for our college's SLCM.
+**MUJSLCM** -> *"why doesn't this exist?"* → a mobile client for our college's SLCM and somehow it has users lmao
 
-**Cube Cryptography** — putting a Rubik's Cube between you and your plaintext.
+**Cube Cryptography** -> putting a Rubik's Cube between you and your plaintext.
 
-**PR Review Bot** — letting an AI take the first look at your pull requests.
+**PR Review Bot** -> letting an AI take the first look at your pull requests.
 
 ### 🌍 open source
 
 **facebook/astryx** → merged contributor
 
 ---
-
+### Current Status
 <p align="center">
 
 <i>somewhere between "this is a terrible idea"</i><br>
