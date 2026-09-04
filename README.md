@@ -57,9 +57,16 @@
 
 ---
 ### Current Status
+
 <p align="center">
 
 <i>somewhere between "this is a terrible idea"</i><br>
 <i>and "wait... it actually works."</i>
+
+<br><br>
+
+<a href="https://open.spotify.com/user/31qys7355s2f6hlsmg7bi37kcz6y">
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31qys7355s2f6hlsmg7bi37kcz6y&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false" alt="Currently playing on Spotify">
+</a>
 
 </p>
