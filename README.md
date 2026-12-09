@@ -53,7 +53,7 @@
 
 ### 🌍 open source
 
-**facebook/astryx** → merged contributor
+**meta/astryx**, **microsoft/fluentui** → merged contributor
 
 ---
 ### Current Status
